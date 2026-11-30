@@ -1,0 +1,2 @@
+/* Vela is English-only. This folder tells macOS which language the app speaks,
+   so dates and system controls match the interface. */

@@ -1,0 +1,6 @@
+AI provider logos from @lobehub/icons-static-png 2.13.0 (MIT License),
+https://github.com/lobehub/lobe-icons
+
+All product names, logos and brands are property of their respective owners.
+They are used here only to identify the services Vela can connect to and do
+not imply any affiliation or endorsement.

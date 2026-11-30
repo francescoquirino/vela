@@ -1,0 +1,15 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+DerivedData/
+xcuserdata/
+*.xcuserstate
+
+# Never commit secrets or personal data
+.env
+.env.*
+*.pem
+*.key
+portfolio.json
+ai.json
